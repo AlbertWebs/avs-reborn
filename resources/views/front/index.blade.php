@@ -73,6 +73,10 @@
     </div>
 
     <style>
+    .modern-categories-grid .row {
+        row-gap: 2rem;
+    }
+
     .modern-cat-card {
         display: block;
         text-decoration: none;
