@@ -72,7 +72,7 @@
 
     <style>
     .modern-categories-grid .row {
-        row-gap: 2rem;
+        row-gap: 1rem;
     }
 
     .modern-cat-card {
@@ -152,7 +152,7 @@
         
         /* Add vertical spacing between category cards */
         .popular-categories-section .row .col-6 {
-            margin-bottom: 1rem !important;
+            margin-bottom: 0 !important;
         }
         
         .modern-cat-card {
@@ -184,7 +184,7 @@
         
         /* Add vertical spacing between category cards */
         .popular-categories-section .row .col-6 {
-            margin-bottom: 0.875rem !important;
+            margin-bottom: 0 !important;
         }
         
         .modern-cat-card {
@@ -706,7 +706,7 @@
         .popular-categories-section .col-6 {
             padding-left: 0.5rem !important;
             padding-right: 0.5rem !important;
-            margin-bottom: 1rem !important;
+            margin-bottom: 0 !important;
         }
         
         .popular-categories-section .modern-cat-card {
@@ -813,6 +813,16 @@
             width: 100% !important;
             max-width: 100% !important;
             box-sizing: border-box;
+            border: 1px solid #e9e3f0 !important;
+            border-radius: 18px !important;
+            box-shadow: 0 8px 24px rgba(38, 20, 50, 0.09) !important;
+            overflow: hidden;
+        }
+
+        .category-section-container .product-media {
+            padding: 0.75rem !important;
+            margin-bottom: 0 !important;
+            background: linear-gradient(180deg, #fff 0%, #f8f6fb 100%);
         }
         
         /* Product images */
@@ -822,7 +832,30 @@
             height: 180px !important;
             max-height: 180px !important;
             width: 100% !important;
-            object-fit: cover !important;
+            object-fit: contain !important;
+            object-position: center !important;
+        }
+
+        .category-section-container .product-action {
+            position: static !important;
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            transform: none !important;
+            padding: 0 1rem 0.25rem !important;
+            background: #fff !important;
+        }
+
+        .category-section-container .product-action .btn-product {
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 44px;
+            border-radius: 10px;
+            background: #66139b;
+            color: #fff !important;
+            font-weight: 700;
         }
         
         /* Product body */
@@ -898,7 +931,7 @@
         }
         
         .category-section-container .product-body {
-            padding: 0.75rem !important;
+            padding: 1rem !important;
         }
         
         .category-section-container .product-title,
@@ -908,7 +941,9 @@
         }
         
         .category-section-container .product-price {
-            font-size: 0.9rem !important;
+            font-size: 1rem !important;
+            font-weight: 700 !important;
+            color: #66139b !important;
         }
         
         .category-section-container .product-cat {
