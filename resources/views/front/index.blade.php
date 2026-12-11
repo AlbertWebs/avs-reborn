@@ -58,7 +58,7 @@
         <div class="modern-categories-grid">
             <div class="row g-3">
                 @foreach($Categories as $Cat)
-                <div class="col-6 col-sm-4 col-lg-2">
+                <div class="col-6 col-sm-6 col-lg-4">
                     <a href="{{url('/')}}/products/{{$Cat->slung}}" class="modern-cat-card">
                         <div class="cat-card-image">
                             <img loading="lazy" src="{{url('/')}}/uploads/categories/{{$Cat->image}}" alt="{{$Cat->cat}}" class="img-fluid">
@@ -108,7 +108,7 @@
     }
     .cat-card-image {
         width: 100%;
-        height: 140px;
+        height: 190px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -116,8 +116,8 @@
         position: relative;
     }
     .cat-card-image img {
-        max-width: 100%;
-        max-height: 100%;
+        width: 100%;
+        height: 100%;
         object-fit: contain;
         transition: transform 0.3s ease;
     }
