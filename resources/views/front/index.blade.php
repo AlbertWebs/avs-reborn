@@ -47,7 +47,7 @@
 
     <br><br>
     <!-- Modern Categories Section -->
-    <div class="container py-4 popular-categories-section">
+    <div class="container py-4 mb-5 popular-categories-section">
         <div class="section-header text-center mb-4">
             <h1 class="section-title" style="font-size: 2.5rem; font-weight: 800; color: #333; margin-bottom: 0.5rem;">Your go-to plug for car audio systems</h1>
             <p class="section-subtitle" style="color: #666; font-size: 1.1rem;">Transform your cabin into a concert hall with our handpicked audio collections.</p>
