@@ -675,6 +675,7 @@
         .popular-categories-section {
             display: block !important;
             padding: 1.5rem 0.75rem !important;
+            margin-top: 1.5rem !important;
         }
         
         .popular-categories-section .section-header {
