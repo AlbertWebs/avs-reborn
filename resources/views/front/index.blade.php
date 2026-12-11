@@ -62,7 +62,6 @@
                         <div class="cat-card-image">
                             <img loading="lazy" src="{{url('/')}}/uploads/categories/{{$Cat->image}}" alt="{{$Cat->cat}}" class="img-fluid">
                         </div>
-                        <h3 class="cat-card-title">{{$Cat->cat}}</h3>
                     </a>
                 </div>
                 @endforeach
@@ -115,7 +114,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        margin-bottom: 1rem;
+        margin-bottom: 0;
         position: relative;
     }
     .cat-card-image img {
@@ -162,7 +161,7 @@
         }
         .cat-card-image {
             height: 90px !important;
-            margin-bottom: 0.625rem !important;
+            margin-bottom: 0 !important;
         }
         .cat-card-title {
             font-size: 0.7rem !important;
@@ -195,6 +194,7 @@
         
         .cat-card-image {
             height: 85px !important;
+            margin-bottom: 0 !important;
         }
         
         .cat-card-title {
@@ -717,7 +717,7 @@
         
         .popular-categories-section .cat-card-image {
             height: 100px !important;
-            margin-bottom: 0.75rem !important;
+            margin-bottom: 0 !important;
         }
         
         .popular-categories-section .cat-card-title {
@@ -950,7 +950,7 @@
 
         .popular-categories-section .cat-card-image {
             height: 100px !important;
-            margin-bottom: 0.625rem !important;
+            margin-bottom: 0 !important;
         }
 
         .popular-categories-section .cat-card-title {
