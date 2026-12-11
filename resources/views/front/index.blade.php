@@ -522,7 +522,7 @@
                                     @endforeach
                                 </div><!-- End .product-cat -->
                                 <h3 class="product-title"><a href="{{url('/')}}/product/{{$item->slung}}">{{$item->name}}</a></h3><!-- End .product-title -->
-                                <div class="product-price">
+                                <div class="product-price" style="font-weight: 700;">
                                     KES{{$item->price}}
                                 </div><!-- End .product-price -->
                                 <?php
