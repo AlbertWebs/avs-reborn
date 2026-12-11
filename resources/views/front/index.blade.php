@@ -428,8 +428,25 @@
     @foreach ($Category as $category)
         <?php 
             // Check if category has featured products to display
-            $Featured = DB::table('product')->where('stock','In Stock')->where('cat',$category->id)->where('featured','1')->limit('4')->get();
-            $CountFeatured = count($Featured);
+            $Featured = DB::table('product')
+                ->where('stock', 'In Stock')
+                ->where('cat', $category->id)
+                ->where('featured', '1')
+                ->orderBy('id', 'DESC')
+                ->limit(4)
+                ->get();
+
+            // Keep homepage category sections populated when no products are featured yet.
+            if ($Featured->isEmpty()) {
+                $Featured = DB::table('product')
+                    ->where('stock', 'In Stock')
+                    ->where('cat', $category->id)
+                    ->orderBy('id', 'DESC')
+                    ->limit(4)
+                    ->get();
+            }
+
+            $CountFeatured = $Featured->count();
         ?>
         @if($CountFeatured > 0)
         <div class="container py-5 category-section-container" style="background: #f8f9fa; border-radius: 24px; margin: 2rem auto; padding: 2.5rem !important;">
