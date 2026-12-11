@@ -1015,4 +1015,10 @@
   min-height:200px;
 }
 
+@media screen and (max-width: 767px) {
+  .header.header-10.header-intro-clearance .cart-dropdown .cart-txt {
+    display: none !important;
+  }
+}
+
 /*# sourceMappingURL=demo-13.css.map */
