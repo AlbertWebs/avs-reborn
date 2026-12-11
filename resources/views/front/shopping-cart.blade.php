@@ -28,7 +28,7 @@
             <a href="#" class="dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-display="static">
                 <i class="icon-shopping-cart"></i>
                 <span class="cart-count">{{ Cart::count() }}</span>
-                <span class="cart-txt">Cart</span>
+                <span class="cart-txt d-none d-md-inline">Cart</span>
             </a>
 
             <div class="dropdown-menu dropdown-menu-right">

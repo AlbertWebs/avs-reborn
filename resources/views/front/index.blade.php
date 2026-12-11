@@ -944,8 +944,8 @@
 
         .popular-categories-section .modern-cat-card {
             border-radius: 14px !important;
-            padding: 0.875rem 0.5rem !important;
-            min-height: 150px !important;
+            padding: 0.5rem !important;
+            min-height: 0 !important;
         }
 
         .popular-categories-section .cat-card-image {
@@ -1042,8 +1042,8 @@
         }
 
         .popular-categories-section .modern-cat-card {
-            min-height: 150px !important;
-            padding: 0.8rem 0.45rem !important;
+            min-height: 0 !important;
+            padding: 0.5rem !important;
         }
 
         .popular-categories-section .cat-card-image {

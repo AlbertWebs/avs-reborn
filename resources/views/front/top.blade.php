@@ -94,6 +94,7 @@
 
 @media (max-width: 767px) {
     .header-top {
+        display: none !important;
         padding: 0.4rem 0 !important;
     }
     
