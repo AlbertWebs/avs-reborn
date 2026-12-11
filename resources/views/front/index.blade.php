@@ -45,7 +45,6 @@
     <div class="mb-5"></div>
     @endif
 
-    <br><br>
     <!-- Modern Categories Section -->
     <div class="container py-4 mb-5 popular-categories-section">
         <div class="section-header text-center mb-4">
@@ -928,13 +927,35 @@
         }
         
         .popular-categories-section .section-title {
-            font-size: 1.25rem !important;
+            font-size: 1.4rem !important;
             margin-bottom: 0.375rem !important;
+            line-height: 1.2 !important;
         }
         
         .popular-categories-section .section-subtitle {
-            font-size: 0.85rem !important;
+            font-size: 0.9rem !important;
             padding: 0 0.75rem;
+            line-height: 1.45 !important;
+        }
+
+        .popular-categories-section .section-header {
+            margin-bottom: 1.25rem !important;
+        }
+
+        .popular-categories-section .modern-cat-card {
+            border-radius: 14px !important;
+            padding: 0.875rem 0.5rem !important;
+            min-height: 150px !important;
+        }
+
+        .popular-categories-section .cat-card-image {
+            height: 100px !important;
+            margin-bottom: 0.625rem !important;
+        }
+
+        .popular-categories-section .cat-card-title {
+            font-size: 0.78rem !important;
+            line-height: 1.25 !important;
         }
         
         /* Category Product Sections */
@@ -1011,7 +1032,26 @@
         }
         
         .popular-categories-section .section-title {
-            font-size: 1.1rem !important;
+            font-size: 1.4rem !important;
+            line-height: 1.2 !important;
+        }
+
+        .popular-categories-section .section-subtitle {
+            font-size: 0.9rem !important;
+            line-height: 1.45 !important;
+        }
+
+        .popular-categories-section .modern-cat-card {
+            min-height: 150px !important;
+            padding: 0.8rem 0.45rem !important;
+        }
+
+        .popular-categories-section .cat-card-image {
+            height: 100px !important;
+        }
+
+        .popular-categories-section .cat-card-title {
+            font-size: 0.78rem !important;
         }
         
         /* Override inline styles for product images on extra small screens */
